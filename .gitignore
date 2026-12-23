@@ -1,0 +1,15 @@
+# Editor directories and files
+.vscode
+
+# IDE - VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# System files
+*/*.lnk
+*desktop.ini
+.DS_Store
+Thumbs.db
